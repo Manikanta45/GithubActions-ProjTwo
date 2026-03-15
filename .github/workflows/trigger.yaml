@@ -19,7 +19,6 @@ on:
         - 'CONTRIBUTING.md'
         - 'CODE_OF_CONDUCT.md'
         - 'LICENSE'
-        - '.github/**'
 
 jobs:
     deploy:
