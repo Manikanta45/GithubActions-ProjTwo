@@ -13,16 +13,13 @@ on:
         - main
         - 'dev-*'
         - 'featue-*'
-  path:
-    - 'src/**'
-    - 'docs/**'
-  path-ignore:
-    - 'README.md'
-    - 'CHANGELOG.md'
-    - 'CONTRIBUTING.md'
-    - 'CODE_OF_CONDUCT.md'
-    - 'LICENSE'
-    - '.github/**'
+    paths-ignore:
+        - 'README.md'
+        - 'CHANGELOG.md'
+        - 'CONTRIBUTING.md'
+        - 'CODE_OF_CONDUCT.md'
+        - 'LICENSE'
+        - '.github/**'
 
 jobs:
     deploy:
